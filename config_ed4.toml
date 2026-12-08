@@ -1,0 +1,12 @@
+# EPTS 추진내역 검색도구 배포 설정
+[client]
+showErrorDetails = "none"   # 예외 발생 시 traceback(서버 경로·소스) 숨김
+toolbarMode = "viewer"      # 개발자 메뉴 숨김
+
+[server]
+enableXsrfProtection = true
+enableCORS = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
