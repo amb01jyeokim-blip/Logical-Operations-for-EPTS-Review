@@ -470,10 +470,10 @@ def show(formula: str, errors: list[str]) -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="EPTS 추진내역 검색도구", page_icon="🔎", layout="wide")
+    st.set_page_config(page_title="EPTS 추진내역 검색도구", page_icon="🧭", layout="wide")
     sidebar()
 
-    st.title("🔎 EPTS 추진내역 검색도구")
+    st.title("🧭 EPTS 추진내역 검색도구")
     st.caption("불리언 연산자를 활용해 정부 보도자료를 선별하는 MS Excel 검색 함수식 생성도구입니다.")
     mode = st.radio("함수식 유형", [STATIC, DYNAMIC], horizontal=True, key="mode")
     dynamic = mode == DYNAMIC
@@ -523,4 +523,4 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 
-#2026.11월 KDI 인턴십
+#2026.11월 KDI EIEC Internship, Jungyeo Kim
