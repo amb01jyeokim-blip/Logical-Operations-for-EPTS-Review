@@ -1,0 +1,8 @@
+[client]
+showErrorDetails = "none"
+
+[server]
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
